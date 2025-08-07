@@ -107,7 +107,8 @@ Follow these steps to set up the project locally.
    ```
 
 ### Dataset Setup
-The dataset used for training is **not included** in this repository due to its size. You must download it separately. The project expects the dataset to be in a folder named `raw-img/` in the root directory, with the following structure:
+The dataset used for training is **not included** in this repository due to its size. You must download it separately from Kaggle. [https://www.kaggle.com/datasets/alessiocorrado99/animals10]
+The project expects the dataset to be in a folder named `raw-img/` in the root directory, with the following structure:
 
 ```
 raw-img/
